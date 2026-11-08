@@ -64,9 +64,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt therapy in the here and now", "Working with bodily anxiety signals", "Telling real threat from habitual tension", "Support for decisions without rushing"],
     },
     format: L(
-      "Онлайн, 60 хвилин. Zoom, Google Meet або Telegram. Конфіденційно, без черги.",
-      "Онлайн, 60 минут. Zoom, Google Meet или Telegram. Конфиденциально, без очереди.",
-      "Online, 60 minutes. Zoom, Google Meet, or Telegram. Confidential, no waiting list.",
+      "Онлайн, 50 хвилин. Zoom, Google Meet або Telegram. Конфіденційно, без черги.",
+      "Онлайн, 50 минут. Zoom, Google Meet или Telegram. Конфиденциально, без очереди.",
+      "Online, 50 minutes. Zoom, Google Meet, or Telegram. Confidential, no waiting list.",
     ),
     faq: faq([
       ["Чи можна працювати з тривогою онлайн?", "Так. Для тривожності онлайн-формат часто навіть зручніший: ви залишаєтесь у своєму просторі й можете одразу помічати, як тіло реагує.", "Можно ли работать с тревогой онлайн?", "Да. Для тревожности онлайн-формат часто даже удобнее: вы остаётесь в своём пространстве и сразу замечаете реакции тела.", "Can anxiety be treated online?", "Yes. For anxiety, online sessions are often even more convenient: you stay in your own space and can notice body reactions immediately."],
@@ -126,9 +126,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["A Gestalt approach to fear and control", "Breath and bodily presence", "Working with avoidance", "Rebuilding everyday safety"],
     },
     format: L(
-      "Онлайн, 60 хвилин. Можна починати навіть якщо ви боїтеся, що атака трапиться під час сесії — це теж можна прожити в контакті.",
-      "Онлайн, 60 минут. Можно начинать даже если вы боитесь, что атака случится во время сессии — это тоже можно прожить в контакте.",
-      "Online, 60 minutes. You can start even if you fear an attack during the session — that, too, can be lived through in contact.",
+      "Онлайн, 50 хвилин. Можна починати навіть якщо ви боїтеся, що атака трапиться під час сесії — це теж можна прожити в контакті.",
+      "Онлайн, 50 минут. Можно начинать даже если вы боитесь, что атака случится во время сессии — это тоже можно прожить в контакте.",
+      "Online, 50 minutes. You can start even if you fear an attack during the session — that, too, can be lived through in contact.",
     ),
     faq: faq([
       ["Панічна атака — це інфаркт?", "Симптоми можуть бути схожі, тому медичне обстеження корисне, щоб виключити соматичні причини. Якщо серце перевірене, далі працюємо зі страхом і нервовою системою.", "Паническая атака — это инфаркт?", "Симптомы могут быть похожи, поэтому медицинское обследование полезно, чтобы исключить соматические причины. Если сердце проверено, дальше работаем со страхом и нервной системой.", "Is a panic attack a heart attack?", "Symptoms can look similar, so a medical check is useful to rule out physical causes. If the heart is fine, we work with fear and the nervous system."],
@@ -184,9 +184,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt therapy of contact and support", "Working with self-criticism", "Restoring bodily sensitivity", "Daily actions without violence toward yourself"],
     },
     format: L(
-      "Онлайн, 60 хвилин. Якщо стан дуже важкий, терапія не замінює психіатра — можна поєднувати.",
-      "Онлайн, 60 минут. Если состояние очень тяжёлое, терапия не заменяет психиатра — можно сочетать.",
-      "Online, 60 minutes. If the state is very severe, therapy does not replace a psychiatrist — both can run together.",
+      "Онлайн, 50 хвилин. Якщо стан дуже важкий, терапія не замінює психіатра — можна поєднувати.",
+      "Онлайн, 50 минут. Если состояние очень тяжёлое, терапия не заменяет психиатра — можно сочетать.",
+      "Online, 50 minutes. If the state is very severe, therapy does not replace a psychiatrist — both can run together.",
     ),
     faq: faq([
       ["Чим депресія відрізняється від смутку?", "Смуток рухається й пов’язаний із подією. Депресивний стан тримається, забирає сили й часто позбавляє навіть смутку — лишається порожнеча.", "Чем депрессия отличается от грусти?", "Грусть движется и связана с событием. Депрессивное состояние держится, забирает силы и часто лишает даже грусти — остаётся пустота.", "How is depression different from sadness?", "Sadness moves and is tied to an event. A depressive state persists, drains energy, and often takes sadness away too — leaving emptiness."],
@@ -242,9 +242,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Individual Gestalt therapy", "Couples therapy, 80 minutes", "Working the conflict cycle", "Contact with feeling instead of blame"],
     },
     format: L(
-      "Індивідуально 60 хв / 1900 грн або парна зустріч 80 хв / 3300 грн. Онлайн.",
-      "Индивидуально 60 мин / 1900 грн или парная встреча 80 мин / 3300 грн. Онлайн.",
-      "Individual 60 min / 1900 UAH or couples 80 min / 3300 UAH. Online.",
+      "Індивідуально 50 хв / 1900 грн або парна зустріч 80 хв / 3300 грн. Онлайн.",
+      "Индивидуально 50 мин / 1900 грн или парная встреча 80 мин / 3300 грн. Онлайн.",
+      "Individual 50 min / 1900 UAH or couples 80 min / 3300 UAH. Online.",
     ),
     faq: faq([
       ["Чи можна прийти без партнера?", "Так. Індивідуальна робота зі стосунками часто змінює пару, бо змінюється ваша частина циклу.", "Можно ли прийти без партнёра?", "Да. Индивидуальная работа с отношениями часто меняет пару, потому что меняется ваша часть цикла.", "Can I come without a partner?", "Yes. Individual work on relationships often changes the pair, because your part of the cycle changes."],
@@ -300,9 +300,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt dialogue with the inner judge", "Body-based I want / I don’t want", "Boundaries in relationships", "An experience of being received in contact"],
     },
     format: L(
-      "Індивідуальні онлайн-сесії 60 хвилин. Темп м’який: без «прокачки впевненості» через насильство над собою.",
-      "Индивидуальные онлайн-сессии 60 минут. Темп мягкий: без «прокачки уверенности» через насилие над собой.",
-      "Individual online sessions, 60 minutes. A gentle pace: no “confidence training” through self-violence.",
+      "Індивідуальні онлайн-сесії 50 хвилин. Темп м’який: без «прокачки впевненості» через насильство над собою.",
+      "Индивидуальные онлайн-сессии 50 минут. Темп мягкий: без «прокачки уверенности» через насилие над собой.",
+      "Individual online sessions, 50 minutes. A gentle pace: no “confidence training” through self-violence.",
     ),
     faq: faq([
       ["Чому афірмації не допомагають?", "Бо внутрішня частина, яка не вірить, стає ще голоснішою. Потрібен контакт із нею, а не шар позитиву зверху.", "Почему аффирмации не помогают?", "Потому что внутренняя часть, которая не верит, становится ещё громче. Нужен контакт с ней, а не слой позитива сверху.", "Why don’t affirmations help?", "Because the part that does not believe gets louder. It needs contact, not a layer of positivity on top."],
@@ -358,9 +358,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt work with boundaries", "Contact with bodily fatigue", "Separating your needs from others’ expectations", "Meaning without self-sacrifice"],
     },
     format: L(
-      "Онлайн 60 хвилин. Можна почати навіть якщо здається, що «на терапію теж немає сил» — темп підлаштовуємо.",
-      "Онлайн 60 минут. Можно начать даже если кажется, что «на терапию тоже нет сил» — темп подстраиваем.",
-      "Online, 60 minutes. You can start even if it feels like there is no energy for therapy either — we adjust the pace.",
+      "Онлайн 50 хвилин. Можна почати навіть якщо здається, що «на терапію теж немає сил» — темп підлаштовуємо.",
+      "Онлайн 50 минут. Можно начать даже если кажется, что «на терапию тоже нет сил» — темп подстраиваем.",
+      "Online, 50 minutes. You can start even if it feels like there is no energy for therapy either — we adjust the pace.",
     ),
     faq: faq([
       ["Вигорання і депресія — це одне?", "Ні. Вони можуть накладатися, але вигорання частіше прив’язане до ролі й навантаження. Якщо є стійка порожнеча й безнадія — потрібна ширша оцінка.", "Выгорание и депрессия — это одно?", "Нет. Они могут накладываться, но выгорание чаще привязано к роли и нагрузке. Если есть устойчивая пустота и безнадёжность — нужна более широкая оценка.", "Are burnout and depression the same?", "No. They can overlap, but burnout is more tied to role and load. Lasting emptiness and hopelessness need a wider assessment."],
@@ -416,9 +416,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt work with loss", "Contact with anger and guilt", "Boundaries after the break", "Support for the parental role without war"],
     },
     format: L(
-      "Індивідуальні онлайн-сесії 60 хвилин. Парний формат — лише за згодою обох і якщо це безпечно.",
-      "Индивидуальные онлайн-сессии 60 минут. Парный формат — только с согласия обоих и если это безопасно.",
-      "Individual online sessions, 60 minutes. Couples format only with both people’s consent and if it is safe.",
+      "Індивідуальні онлайн-сесії 50 хвилин. Парний формат — лише за згодою обох і якщо це безпечно.",
+      "Индивидуальные онлайн-сессии 50 минут. Парный формат — только с согласия обоих и если это безопасно.",
+      "Individual online sessions, 50 minutes. Couples format only with both people’s consent and if it is safe.",
     ),
     faq: faq([
       ["Я ініціатор розлучення. Чому мені так погано?", "Тому що ви теж втрачаєте спільне життя. Полегшення і горе можуть жити разом.", "Я инициатор развода. Почему мне так плохо?", "Потому что вы тоже теряете общую жизнь. Облегчение и горе могут жить вместе.", "I initiated the divorce. Why do I feel so bad?", "Because you are also losing a shared life. Relief and grief can live together."],
@@ -478,9 +478,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt contact with your own needs", "Boundaries without cruelty", "Work with fear of being alone", "Leaving the rescuer role"],
     },
     format: L(
-      "Індивідуальна онлайн-терапія 60 хвилин. Партнера приводити не обов’язково — зміна починається з вас.",
-      "Индивидуальная онлайн-терапия 60 минут. Партнёра приводить не обязательно — изменение начинается с вас.",
-      "Individual online therapy, 60 minutes. You do not have to bring a partner — change starts with you.",
+      "Індивідуальна онлайн-терапія 50 хвилин. Партнера приводити не обов’язково — зміна починається з вас.",
+      "Индивидуальная онлайн-терапия 50 минут. Партнёра приводить не обязательно — изменение начинается с вас.",
+      "Individual online therapy, 50 minutes. You do not have to bring a partner — change starts with you.",
     ),
     faq: faq([
       ["Це любов чи залежність?", "Любов лишає простір бути окремим. Залежність вимагає постійного підтвердження, що вас не кинуть.", "Это любовь или зависимость?", "Любовь оставляет пространство быть отдельным. Зависимость требует постоянного подтверждения, что вас не бросят.", "Is this love or dependence?", "Love leaves room to be separate. Dependence demands constant proof that you will not be left."],
@@ -536,9 +536,9 @@ export const SERVICES: ServiceRecord[] = [
       en: ["Gestalt contact and presence", "Work with shame", "Restoring the wish to be with people", "Self-support in aloneness without self-attack"],
     },
     format: L(
-      "Онлайн 60 хвилин. Підходить, якщо ви в іншій країні або ще не маєте кола підтримки поруч.",
-      "Онлайн 60 минут. Подходит, если вы в другой стране или пока нет круга поддержки рядом.",
-      "Online, 60 minutes. Suitable if you are in another country or do not yet have a support circle nearby.",
+      "Онлайн 50 хвилин. Підходить, якщо ви в іншій країні або ще не маєте кола підтримки поруч.",
+      "Онлайн 50 минут. Подходит, если вы в другой стране или пока нет круга поддержки рядом.",
+      "Online, 50 minutes. Suitable if you are in another country or do not yet have a support circle nearby.",
     ),
     faq: faq([
       ["Самотність і бути наодинці — одне й те саме?", "Ні. Наодинці можна бути в ресурсі. Самотність — це біль відсутності значущого контакту.", "Одиночество и быть наедине — одно и то же?", "Нет. Наедине можно быть в ресурсе. Одиночество — это боль отсутствия значимого контакта.", "Are loneliness and being alone the same?", "No. Aloneness can be resourcing. Loneliness is the pain of missing meaningful contact."],

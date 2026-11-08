@@ -19,7 +19,7 @@
       },
       {
         "question": "How long is a session?",
-        "answer": "An individual session lasts 60 minutes; a couples session lasts 80 minutes."
+        "answer": "An individual session lasts 50 minutes; a couples session lasts 80 minutes."
       }
     ]
   },
@@ -79,7 +79,7 @@
     "subtitle": "Therapy fees",
     "individual": {
       "name": "Individual Therapy",
-      "price": "60 min / 1900 UAH",
+      "price": "50 min / 1900 UAH",
       "checkName": "Work focused on creating meaningful change in the client's life:",
       "items": [
         "Sessions take place once or twice a week, depending on the client's needs.",
@@ -97,6 +97,27 @@
         "A space where you can truly see each other and decide how to build your life — together or apart."
       ]
     }
+  },
+  "howItWorks": {
+    "title": "How the first consultation works",
+    "steps": [
+      {
+        "title": "Submit a request",
+        "description": "Choose a convenient way to get in touch and leave your contact details."
+      },
+      {
+        "title": "Schedule a consultation",
+        "description": "We get in touch with you to agree on a convenient time and payment for the consultation."
+      },
+      {
+        "title": "Introduction and first meeting",
+        "description": "You discuss your situation, expectations, and the request you’d like to work on."
+      },
+      {
+        "title": "Decide on the next steps",
+        "description": "Together you discuss possible next steps and whether continuing therapy feels right for you."
+      }
+    ]
   },
   "reviews": {
     "items": [
@@ -378,7 +399,7 @@
     "brandName": "Irina Komarova",
     "brandRole": "Psychologist for Adults",
     "tagline": "Online consultations · Zoom, Meet, Telegram",
-    "price": "1900 UAH / 60 min",
+    "price": "1900 UAH / 50 min",
     "navigation": "Navigation",
     "contacts": "Contact",
     "navAria": "Footer navigation",
@@ -437,7 +458,7 @@
     "methods": "Therapy methods",
     "format": "Consultation format",
     "pricing": "Pricing",
-    "pricingBody": "Individual session — 60 minutes / 1900 UAH. Couples session — 80 minutes / 3300 UAH. Online.",
+    "pricingBody": "Individual session — 50 minutes / 1900 UAH. Couples session — 80 minutes / 3300 UAH. Online.",
     "faq": "Frequently asked questions",
     "relatedArticles": "From the knowledge base",
     "relatedServices": "Related services",

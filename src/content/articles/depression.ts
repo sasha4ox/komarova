@@ -921,11 +921,11 @@ export const ARTICLES: ArticleRecord[] = [
         "Gratitude can help, but when imposed it wounds. Gestalt starts with what is there: anger, nothing, shame. A list appears if it is alive, not as homework duty.",
       ],
       [
-        "Що якщо я буду мовчати все 60 хвилин?",
+        "Що якщо я буду мовчати все 50 хвилин?",
         "Мовчання — теж матеріал. Терапевт не буде закидати питаннями заради заповнення. Іноді саме витримане мовчання вперше дає досвід «мене витримують».",
-        "Что если я буду молчать все 60 минут?",
+        "Что если я буду молчать все 50 минут?",
         "Молчание — тоже материал. Терапевт не будет забрасывать вопросами ради заполнения. Иногда именно выдержанное молчание впервые даёт опыт «меня выдерживают».",
-        "What if I stay silent for all 60 minutes?",
+        "What if I stay silent for all 50 minutes?",
         "Silence is material too. The therapist will not pelt you with questions to fill space. Sometimes endured silence is the first experience of being borne.",
       ],
       [

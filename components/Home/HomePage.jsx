@@ -24,6 +24,7 @@ export default function HomePage() {
   const tAbout = useTranslations("about");
   const tServices = useTranslations("services");
   const tPricing = useTranslations("pricing");
+  const tHowItWorks = useTranslations("howItWorks");
   const tFaq = useTranslations("faq");
   const locale = useLocale();
   const [isConsultationModalOpen, setIsConsultationModalOpen] = useState(false);
@@ -36,6 +37,7 @@ export default function HomePage() {
   const aboutParagraphs = tAbout("text").split("\n").filter(Boolean);
   const individual = tPricing.raw("individual");
   const couples = tPricing.raw("couples");
+  const howItWorksSteps = tHowItWorks.raw("steps");
   const services = SERVICES.map((service) => ({
     id: service.id,
     name: pick(service.name, locale),
@@ -141,6 +143,28 @@ export default function HomePage() {
             checkName={couples.checkName}
             items={couples.items}
           />
+        </div>
+      </section>
+      <section className={styles.howItWorks} id="how-it-works">
+        <div className={styles.howItWorksInner}>
+          <div className={styles.howItWorksHeader}>
+            <h2 className={styles.sectionName}>{tHowItWorks("title")}</h2>
+          </div>
+          <ol className={styles.howItWorksSteps}>
+            {howItWorksSteps.map((step, index) => (
+              <li key={step.title} className={styles.howItWorksStep}>
+                <span className={styles.howItWorksNumber} aria-hidden="true">
+                  {index + 1}
+                </span>
+                <div className={styles.howItWorksStepContent}>
+                  <h3 className={styles.howItWorksStepTitle}>{step.title}</h3>
+                  <p className={styles.howItWorksStepDescription}>
+                    {step.description}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
       <TypeWriter />

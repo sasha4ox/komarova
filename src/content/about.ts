@@ -45,36 +45,36 @@ export const ABOUT: AboutRecord = {
       "Практикую гештальт-терапію: роботу з переживаннями тут і тепер, без зайвого аналізу минулого заради аналізу.",
       "Важливий живий контакт: що відбувається між нами в сесії, часто відображає те, що відбувається у вашому житті.",
       "Увага до тіла, меж, вибору й відповідальності — не до ярликів.",
-      "Формат індивідуальний (60 хв) або парний (80 хв).",
+      "Формат індивідуальний (50 хв) або парний (80 хв).",
     ],
     ru: [
       "Практикую гештальт-терапию: работу с переживаниями здесь и сейчас, без лишнего анализа прошлого ради анализа.",
       "Важен живой контакт: то, что происходит между нами на сессии, часто отражает то, что происходит в вашей жизни.",
       "Внимание к телу, границам, выбору и ответственности — не к ярлыкам.",
-      "Формат индивидуальный (60 мин) или парный (80 мин).",
+      "Формат индивидуальный (50 мин) или парный (80 мин).",
     ],
     en: [
       "I practice Gestalt therapy: working with experience here and now, without analysing the past for its own sake.",
       "Live contact matters: what happens between us in the session often mirrors what happens in your life.",
       "Attention goes to the body, limits, choice, and responsibility — not to labels.",
-      "Format: individual (60 min) or couples (80 min).",
+      "Format: individual (50 min) or couples (80 min).",
     ],
   },
   format: {
     uk: [
       "Онлайн: Zoom, Google Meet або Telegram.",
       "Конфіденційно. Без черги.",
-      "Індивідуальна сесія — 1900 грн / 60 хв. Парна — 3300 грн / 80 хв.",
+      "Індивідуальна сесія — 1900 грн / 50 хв. Парна — 3300 грн / 80 хв.",
     ],
     ru: [
       "Онлайн: Zoom, Google Meet или Telegram.",
       "Конфиденциально. Без очереди.",
-      "Индивидуальная сессия — 1900 грн / 60 мин. Парная — 3300 грн / 80 мин.",
+      "Индивидуальная сессия — 1900 грн / 50 мин. Парная — 3300 грн / 80 мин.",
     ],
     en: [
       "Online: Zoom, Google Meet, or Telegram.",
       "Confidential. No waiting list.",
-      "Individual session — 1900 UAH / 60 min. Couples — 3300 UAH / 80 min.",
+      "Individual session — 1900 UAH / 50 min. Couples — 3300 UAH / 80 min.",
     ],
   },
   educationPlaceholder: L(
