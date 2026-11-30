@@ -28,10 +28,14 @@ export default function ConditionalGoogleAds() {
     }
 
     const debugSession = isGoogleTagDebugSession();
-    updateConsentMode(
-      marketingConsented || debugSession,
-      analyticsConsented || debugSession,
-    );
+    const allowMarketing = marketingConsented || debugSession;
+    const allowAnalytics = analyticsConsented || debugSession;
+
+    updateConsentMode(allowMarketing, allowAnalytics);
+
+    if ((allowMarketing || allowAnalytics) && window.loadKomarovaGoogleTags) {
+      window.loadKomarovaGoogleTags();
+    }
   }, [marketingConsented, analyticsConsented]);
 
   return null;

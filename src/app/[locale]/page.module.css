@@ -312,12 +312,6 @@
   padding-bottom: 35px;
 }
 
-.offersCards {
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-}
-
 .offersMainHeader {
   display: flex;
   align-items: center;
@@ -351,11 +345,6 @@
 }
 
 @media (max-width: 950px) {
-  .offersCards {
-    flex-direction: column;
-    align-items: center;
-  }
-  
   .offersMainHeader {
     align-items: flex-start;
   }
@@ -499,15 +488,6 @@
   }
 }
 
-.descriptionCardWrapper {
-  display: flex;
-  justify-content: space-around;
-  flex-wrap: wrap;
-  max-width: 1400px;
-  gap: 35px;
-}
-
-
 @media (max-width: 950px) {
  .whatWeDo {
   width: 100%;
@@ -554,11 +534,6 @@
 }
 
 @media (max-width: 950px) {
-  .offersCards {
-    flex-direction: column;
-    align-items: center;
-  }
-  
   .whatWeDoOffersMainHeader {
     align-items: flex-start;
   }

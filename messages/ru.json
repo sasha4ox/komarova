@@ -368,6 +368,12 @@
     "prevAria": "Предыдущий отзыв",
     "nextAria": "Следующий отзыв"
   },
+  "slider": {
+    "carousel": "Слайдер",
+    "prevAria": "Предыдущий слайд",
+    "nextAria": "Следующий слайд",
+    "goToAria": "Слайд {index}"
+  },
   "confirmation": {
     "headline": "Вы ",
     "headlineEm": "записались!",

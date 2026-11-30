@@ -37,11 +37,13 @@
 
 @media (max-width: 950px) {
  .descriptionCard {
-    width: 320px;
+    width: 100%;
+    max-width: 412px;
  }
 
  .descriptionCardPhotoCover {
-    width: 310px;
+    width: calc(100% - 30px);
+    max-width: 382px;
  }
 
  .descriptionCardName {

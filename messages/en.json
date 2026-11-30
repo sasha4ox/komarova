@@ -368,6 +368,12 @@
     "prevAria": "Previous review",
     "nextAria": "Next review"
   },
+  "slider": {
+    "carousel": "Slider",
+    "prevAria": "Previous slide",
+    "nextAria": "Next slide",
+    "goToAria": "Slide {index}"
+  },
   "confirmation": {
     "headline": "You're ",
     "headlineEm": "booked!",

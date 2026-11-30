@@ -1,8 +1,18 @@
 import createMiddleware from "next-intl/middleware";
 import { NextRequest, NextResponse } from "next/server";
 import { routing } from "./i18n/routing";
+import { hreflangLanguages } from "./lib/locale";
 
 const intlMiddleware = createMiddleware(routing);
+
+function alternateLinkHeader(pathname: string) {
+  const stripped = pathname.replace(/^\/(ua|ru|en)(?=\/|$)/, "") || "/";
+  const path = stripped === "/" ? "" : stripped;
+
+  return Object.entries(hreflangLanguages(path))
+    .map(([hreflang, href]) => `<${href}>; rel="alternate"; hreflang="${hreflang}"`)
+    .join(", ");
+}
 
 export default function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
@@ -13,7 +23,13 @@ export default function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301);
   }
 
-  return intlMiddleware(request);
+  const response = intlMiddleware(request);
+
+  if (!response.headers.has("location")) {
+    response.headers.set("Link", alternateLinkHeader(pathname));
+  }
+
+  return response;
 }
 
 export const config = {

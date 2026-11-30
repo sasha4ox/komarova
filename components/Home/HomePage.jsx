@@ -17,6 +17,7 @@ import Contacts from "../Contacts/contacts";
 import DescriptionCard from "../DescriptionCard/descriptionCard";
 import TypeWriter from "../Typewriter/typewriter";
 import ReviewsSlider from "../ReviewsSlider/reviewsSlider";
+import MobileSlider from "../MobileSlider/mobileSlider";
 
 export default function HomePage() {
   const t = useTranslations();
@@ -110,7 +111,7 @@ export default function HomePage() {
             <span>{tServices("subtitle")}</span>
           </div>
         </div>
-        <div className={styles.descriptionCardWrapper}>
+        <MobileSlider layout="wrap" label={tServices("title")}>
           {services.map((service) => (
             <DescriptionCard
               key={service.id}
@@ -119,7 +120,7 @@ export default function HomePage() {
               href={`/services/${service.id}`}
             />
           ))}
-        </div>
+        </MobileSlider>
       </section>
       <section className={styles.offers} id="price">
         <div className={styles.offersMainHeader}>
@@ -128,8 +129,9 @@ export default function HomePage() {
             <span>{tPricing("subtitle")}</span>
           </div>
         </div>
-        <div className={styles.offersCards}>
+        <MobileSlider layout="row" label={tPricing("title")}>
           <Card
+            key="individual"
             name={individual.name}
             price={individual.price}
             photo="Lechenie-psihologicheskogo-besplodiya-800x532.webp"
@@ -137,13 +139,14 @@ export default function HomePage() {
             items={individual.items}
           />
           <Card
+            key="couples"
             name={couples.name}
             price={couples.price}
             photo="bipolar-disorder2.webp"
             checkName={couples.checkName}
             items={couples.items}
           />
-        </div>
+        </MobileSlider>
       </section>
       <section className={styles.howItWorks} id="how-it-works">
         <div className={styles.howItWorksInner}>

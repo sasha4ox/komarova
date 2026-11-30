@@ -9,10 +9,6 @@ import Footer from "../../../components/Footer/footer";
 import AttributionCapture from "../../../components/AttributionCapture/AttributionCapture";
 import GoogleTagDebugPersistence from "../../../components/GoogleTagDebugPersistence/GoogleTagDebugPersistence";
 import ConsentModeDefaults from "../../../components/ConsentModeDefaults/ConsentModeDefaults";
-import {
-  GoogleTagManagerHead,
-  GoogleTagManagerNoscript,
-} from "../../../components/GoogleTagManager/GoogleTagManager";
 import ConditionalGoogleAds from "../../../components/ConditionalGoogleAds/ConditionalGoogleAds";
 import CookieConsent from "../../../components/CookieConsent/CookieConsent";
 import Providers from "../../../components/Providers/Providers";
@@ -77,7 +73,6 @@ export default async function LocaleLayout({ children, params }) {
     <html lang={htmlLang(locale)}>
       <head>
         <ConsentModeDefaults />
-        <GoogleTagManagerHead />
         <meta
           name="google-site-verification"
           content="TR--N6OV8NJ0SCNRunEeDhPJgWKWA1IDzB5zCSIJJt8"
@@ -86,7 +81,6 @@ export default async function LocaleLayout({ children, params }) {
       <body
         className={`${geistSans.variable} ${yesevaSans.variable} ${greatVibes.variable}`}
       >
-        <GoogleTagManagerNoscript />
         <Providers>
           <NextIntlClientProvider messages={messages}>
             <AttributionCapture />

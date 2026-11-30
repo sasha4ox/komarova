@@ -1,5 +1,6 @@
 import Script from "next/script";
 
+// Google tags are injected after cookie consent from ConsentModeDefaults.
 const GTM_ID = "GTM-MP2W8FKK";
 
 export function GoogleTagManagerHead() {

@@ -368,6 +368,12 @@
     "prevAria": "Попередній відгук",
     "nextAria": "Наступний відгук"
   },
+  "slider": {
+    "carousel": "Слайдер",
+    "prevAria": "Попередній слайд",
+    "nextAria": "Наступний слайд",
+    "goToAria": "Слайд {index}"
+  },
   "confirmation": {
     "headline": "Ви ",
     "headlineEm": "записались!",
