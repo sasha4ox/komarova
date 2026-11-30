@@ -18,12 +18,17 @@
 .trackRow {
   display: flex;
   justify-content: center;
+  align-items: stretch;
   gap: 40px;
 }
 
 .slide {
   flex: 0 0 auto;
   min-width: 0;
+}
+
+.trackRow .slide {
+  display: flex;
 }
 
 .controls {

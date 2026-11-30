@@ -44,7 +44,7 @@
 .formHeader {
     font-size: 22px;
     text-align: center;
-    padding: 20px;
+    padding: 20px 20px 40px;
 }
 
 .links {
@@ -99,6 +99,11 @@
     width: 100%;
     max-width: none;
   }
+
+  .formWrapperInModal h2 {
+    width: 100%;
+    text-align: center;
+  }
 }
 
 .formWrapperInModal {
@@ -107,12 +112,14 @@
 
 .formWrapperInModal h2 {
   padding-bottom: 16px;
-  font-size: 20px;
+  font-size: 26px;
+  line-height: 1.3;
 }
 
 .formWrapperInModal .formHeader {
   font-size: 18px;
-  padding: 12px 0 4px;
+  line-height: 1.45;
+  padding: 8px 8px 36px;
 }
 
 @media (min-width: 768px) {

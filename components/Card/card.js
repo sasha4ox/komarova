@@ -28,17 +28,22 @@ export default function Card({ name, price, photo, checkName, items }) {
           alt={t("photoAlt", { name })}
         />
       </div>
-      <div>
-        <span className={styles.offerCheckHeader}>{checkName}</span>
-        <List>
+      <div className={styles.offerDetails}>
+        <p className={styles.offerCheckHeader}>{checkName}</p>
+        <List className={styles.offerList} disablePadding>
           {items &&
             items.map((item) => (
               <ListItem disablePadding key={item}>
-                <ListItemButton>
+                <ListItemButton className={styles.offerItem}>
                   <ListItemIcon classes={{ root: styles.offerChecks }}>
                     <CheckIcon sx={{ color: "white" }} />
                   </ListItemIcon>
-                  <ListItemText primary={item} />
+                  <ListItemText
+                    primary={item}
+                    slotProps={{
+                      primary: { className: styles.offerItemText },
+                    }}
+                  />
                 </ListItemButton>
               </ListItem>
             ))}
